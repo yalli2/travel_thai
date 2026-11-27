@@ -32,6 +32,15 @@ const DRINK_CL={'ชาเย็น':'แก้ว','น้ำมะพร้า
 window.LANG = {
   site:'travel_thai', code:'th', ko:'태국어', en:'Thai', ttsBase:'th',
   voices:[{code:'th-TH',label:'🇹🇭 태국 발음',hello:'สวัสดีครับ'}],
+  notice:{ checked:'2026-11-27', items:[
+    {ico:'🛂', title:'입국·비자', ko:'태국은 2026년 9월 15일부터 일반 무비자 체류를 60일에서 30일로 줄였지만, 한국 일반여권 소지자는 1981년 한·태 사증면제협정에 따라 관광 등 비취업 목적으로 최대 90일까지 무비자 체류가 유지돼요. 다른 나라 기준의 "30일" 정보와 헷갈리지 마세요. 취업 목적은 비자가 필요해요.', src:[['파이낸셜뉴스(주태국 한국대사관 안내 인용)','https://en.fnnews.com/news/202609020003459802'],['뉴스와(2026.9.8)','https://news-wa.com/article/travel/tour-world/2026/09/08/20260908500063'],['주한 태국대사관 무비자 안내','https://seoul.thaiembassy.org/en/publicservice/thailand-s-visa-exemption-scheme']]},
+    {ico:'📝', title:'디지털 입국카드 TDAC', ko:'무비자 여행자를 포함한 모든 외국인은 도착 3일(72시간) 이내에 공식 사이트 tdac.immigration.go.th에서 태국 디지털 입국카드(TDAC)를 무료로 제출해야 해요. 돈을 받는 가짜 TDAC 사이트가 많으니 주소를 꼭 확인하세요.', src:[['TDAC 공식 사이트','https://tdac.immigration.go.th'],['주한 태국대사관','https://seoul.thaiembassy.org/en/publicservice/thailand-s-visa-exemption-scheme'],['태국 정부 포털','https://www.thailand.go.th/guide-book-detail/thailand-digital-arrival-card--tdac---2-2']]},
+    {ico:'🚭', title:'전자담배 금지', ko:'태국에서 전자담배와 액상은 불법이에요. 반입하면 최대 10년 징역 또는 물품가 5배 벌금, 소지만 해도 최대 5년 징역 또는 4배 벌금, 공공장소 사용은 최대 5,000바트 벌금이 규정돼 있어요. 짐에 아예 넣지 마세요.', src:[['태국관광청(TAT) 뉴스룸','https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/'],['Thaiger(2025.3)','https://thethaiger.com/news/national/thailand-warns-vaping-could-lead-to-5-years-in-prison']]},
+    {ico:'🧾', title:'부가세(VAT) 환급', ko:'"VAT Refund for Tourists" 매장에서 같은 날 한 매장에서 2,000바트(부가세 포함) 이상 사면 환급 서류(P.P.10)를 받을 수 있어요. 구입일 포함 60일 이내에 물건을 가지고 출국해야 하고, 출국일 체크인 전에 공항 세관에서 물건과 서류를 보여 주고 도장을 받으세요.', src:[['태국 국세청 VAT 환급 조건','https://vrtmap.rd.go.th/gps/en/Conditions.aspx'],['태국 정부 포털','https://thailand.go.th/event-detail/001_02_334']]},
+    {ico:'🍺', title:'주류 판매 시간', ko:'2026년 5월 29일부터 일반 주류 판매 시간이 오전 11시~자정으로 바뀌어, 예전의 오후 2~5시 판매 금지가 없어졌어요. 선거일·주요 불교 기념일 등에는 판매가 제한될 수 있고 사원에서는 판매·음주가 금지예요.', src:[['태국관광청(TAT) 뉴스룸 2026.5','https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand-what-tourists-need-to-know/']]},
+    {ico:'🛕', title:'왕궁 복장·입장료', ko:'방콕 왕궁 외국인 입장료는 500바트(왓프라깨우 포함)이고 매표는 오전 8시 30분~오후 3시 30분이에요. 민소매·배꼽티·비치는 옷, 짧은 반바지·미니스커트, 찢어지거나 몸에 붙는 바지는 입장할 수 없어요.', src:[['왕궁 공식 사이트','https://royalgrandpalace.th/en/visit/practical-information']]},
+    {ico:'📞', title:'긴급 연락처·안전', ko:'경찰 191, 응급의료(구급차) 1669, 관광경찰 1155(외국어 지원). 외교부 영사콜센터 +82-2-3210-0404(24시간). 태국·라오스 접경 등 일부 지역은 취업사기 예방을 위한 특별여행주의보가 유지되고 있으니 "고수익 해외 취업" 제안은 조심하세요.', src:[['태국 정부 포털 — 주요 전화번호','https://www.thailand.go.th/guide-book-detail/009_152'],['YTN 2026.9.5 여행경보 조정','https://www.ytn.co.kr/_ln/0101_202609050955325756'],['외교부 해외안전여행','https://www.0404.go.kr']]}
+  ]},
   ui:{ name:'Passport', accentName:'ไปกันเลย!', heroFromTo:'공항에서 야시장 노점까지',
     parts:['ก่อนออกเดินทาง','พื้นฐาน','ระหว่างทาง','ชีวิตสังคม','เที่ยวอย่างปลอดภัย','ไปกินกัน!'],
     icons:'สัญลักษณ์ในบทเรียน', map:'แผนที่การเดินทาง', vocab:'คำศัพท์', wall:'กระดานของห้องเรียน', myPassport:'พาสปอร์ตของฉัน',
